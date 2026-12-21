@@ -31,7 +31,7 @@ Each corner is an A extrusion with an F extrusion next to it, joined by two T-nu
 2. Push both bottom ends against a 1-2-3 block, so they are **flush**.
 3. Tighten both screws through the access holes in the A extrusion.
 
-![Close-up: the A extrusion slides over the screw heads](../../../.gitbook/assets/n255c-d_12.png)
+![Close-up: the A extrusion slides over the screw heads](../../../.gitbook/assets/n255gif-d_12.gif)
 {% endstep %}
 
 {% step %}
@@ -40,7 +40,7 @@ Each corner is an A extrusion with an F extrusion next to it, joined by two T-nu
 1. Roll one M5 T-nut into the slot of the A extrusion that faces the F extrusion, **just past the end** of the F extrusion.
 2. Fit one M5x6mm BHCS loosely in it. The Y gantry slides onto it in Phase 3.
 
-![Close-up: the gantry T-nut goes in just past the end of F](../../../.gitbook/assets/n255c-s_13_l.png)
+![Close-up: the gantry T-nut goes in just past the end of F](../../../.gitbook/assets/n255gif-s_13_l.gif)
 {% endstep %}
 {% endstepper %}
 
@@ -71,9 +71,9 @@ Seen from the front, this side is on your left. Build it lying flat on the table
 3. Slide the C extrusion under the screw heads of the front corner, until the front ends are flush.
 4. Slide the rear corner onto the back end of the C extrusion, flush with the end.
 
-![The C extrusion and the rear corner sliding on](../../../.gitbook/assets/n255c-s_22.png)
+![The C extrusion and the rear corner sliding on](../../../.gitbook/assets/n255gif-s_22.gif)
 
-![Close-up: the screw heads go into the slots of C](../../../.gitbook/assets/n255c-d_22.png)
+![Close-up: the screw heads go into the slots of C](../../../.gitbook/assets/n255gif-d_22.gif)
 {% endstep %}
 
 {% step %}
@@ -84,7 +84,7 @@ Seen from the front, this side is on your left. Build it lying flat on the table
 3. Hold a **1-2-3 block** against the outside of each corner to square the side.
 4. Tighten all six screws fully.
 
-![The D extrusion sliding into both A extrusions](../../../.gitbook/assets/n255c-s_23.png)
+![The D extrusion sliding into both A extrusions](../../../.gitbook/assets/n255gif-s_23.gif)
 
 ![Close-up: the access holes under C](../../../.gitbook/assets/nebula-255-d_23h.png)
 {% endstep %}
@@ -115,9 +115,9 @@ Seen from the front, this side is on your right. It is the **mirror image** of t
 3. Slide the C extrusion under the screw heads of the front corner, until the front ends are flush.
 4. Slide the rear corner onto the back end of the C extrusion, flush with the end.
 
-![The C extrusion and the rear corner sliding on](../../../.gitbook/assets/n255c-s_22r.png)
+![The C extrusion and the rear corner sliding on](../../../.gitbook/assets/n255gif-s_22r.gif)
 
-![Close-up: the screw heads go into the slots of C](../../../.gitbook/assets/n255c-d_22r.png)
+![Close-up: the screw heads go into the slots of C](../../../.gitbook/assets/n255gif-d_22r.gif)
 {% endstep %}
 
 {% step %}
@@ -128,7 +128,7 @@ Seen from the front, this side is on your right. It is the **mirror image** of t
 3. Hold a **1-2-3 block** against the outside of each corner to square the side.
 4. Tighten all six screws fully.
 
-![The D extrusion sliding into both A extrusions](../../../.gitbook/assets/n255c-s_23r.png)
+![The D extrusion sliding into both A extrusions](../../../.gitbook/assets/n255gif-s_23r.gif)
 
 ![Close-up: the access holes under C](../../../.gitbook/assets/nebula-255-d_23hr.png)
 {% endstep %}
